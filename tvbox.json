@@ -1,17 +1,19 @@
 {
-  "作者": "Skyworth TVBox",
-  "站点": [],
-  "解析": [],
-  "规则": [],
-  "搜索": [],
-  "影片": [],
-  "直播": "live.m3u",
-  "通知": "",
-  "首页": "",
-  "分类": [
-    {"名称": "电影", "类型": "movie"},
-    {"名称": "电视剧", "类型": "tv"},
-    {"名称": "动漫", "类型": "anime"},
-    {"名称": "综艺", "类型": "variety"}
-  ]
+  "logo": "",
+  "homepage": "",
+  "sites": [],
+  "lives": [
+    {
+      "name": "公开直播列表",
+      "type": 0,
+      "playerType": 1,
+      "url": "https://cdn.jsdelivr.net/gh/HujkTg/skyworth-tvbox@main/live.m3u"
+    }
+  ],
+  "parses": [],
+  "flags": [],
+  "ijk": [],
+  "ads": [],
+  "wallpaper": "",
+  "spider": ""
 }
